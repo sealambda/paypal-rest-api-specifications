@@ -1186,15 +1186,6 @@
             "description": "The <a href=\"https://tools.ietf.org/html/rfc6901\">JSON Pointer</a> to the target document location at which to complete the operation."
           },
           "value": {
-            "type": [
-              "number",
-              "integer",
-              "string",
-              "boolean",
-              "null",
-              "array",
-              "object"
-            ],
             "title": "Patch Value",
             "description": "The value to apply. The <code>remove</code> operation does not require a value."
           },

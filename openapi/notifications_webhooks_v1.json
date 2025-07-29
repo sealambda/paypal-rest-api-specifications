@@ -572,6 +572,7 @@
         "summary": "List available events",
         "description": "Lists available events to which any webhook can subscribe. For a list of supported events, see [Webhook event names](/docs/api/notifications/webhooks/event-names/).",
         "operationId": "webhooks-event-types.list",
+        "security": [],
         "responses": {
           "200": {
             "description": "A successful request returns the HTTP `200 OK` status code and a JSON response body that lists available events to which any webhook can subscribe.",
@@ -1529,15 +1530,6 @@
             "description": "The <a href=\"https://tools.ietf.org/html/rfc6901\">JSON Pointer</a> to the target document location at which to complete the operation."
           },
           "value": {
-            "type": [
-              "number",
-              "integer",
-              "string",
-              "boolean",
-              "null",
-              "array",
-              "object"
-            ],
             "title": "Patch Value",
             "description": "The value to apply. The <code>remove</code> operation does not require a value."
           },

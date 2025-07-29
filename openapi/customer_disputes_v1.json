@@ -12186,15 +12186,7 @@
           "minLength": 1,
           "maxLength": 2000,
           "pattern": "^[0-9A-Z_]+$"
-        },
-        "enum": [
-          "REQUIRED_ACTION",
-          "REQUIRED_OTHER_PARTY_ACTION",
-          "UNDER_PAYPAL_REVIEW",
-          "RESOLVED",
-          "OPEN_INQUIRIES",
-          "APPEALABLE"
-        ]
+        }
       },
       "update_time_before": {
         "name": "update_time_before",

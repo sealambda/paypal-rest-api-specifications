@@ -1118,6 +1118,7 @@
         "summary": "Receive updated order information via callback URL",
         "description": "The documentation for this 'endpoint' is different from the other endpoints under v2 Orders. For this endpoint the role of client and server is reversed. The client sending the request is PayPal, and the server sending the response is the merchant. In the request, PayPal will send the buyer's redacted shipping address and selected shipping option to the callback URL defined the create order request. The response from the merchant will update the Orders resource.",
         "operationId": "server.callback",
+        "security": [],
         "responses": {
           "200": {
             "description": "The callback to merchant was successful.",
