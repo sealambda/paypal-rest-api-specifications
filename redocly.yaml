@@ -11,9 +11,63 @@ theme:
         primary:
           main: "#32329f"
     generateCodeSamples:
-      languages:  # Array of language config objects; indicates in which languages to generate code samples.
+      languages: # Array of language config objects; indicates in which languages to generate code samples.
         - lang: curl
         - lang: Node.js
         - lang: JavaScript
         - lang: PHP
         - lang: Python
+
+apis:
+  billing-subscriptions@v1:
+    root: ./openapi/billing_subscriptions_v1.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/billing-subscriptions.ts
+  catalogs-products@v1:
+    root: ./openapi/catalogs_products_v1.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/catalogs-products.ts
+  checkout-orders@v2:
+    root: ./openapi/checkout_orders_v2.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/checkout-orders.ts
+  customer-disputes@v1:
+    root: ./openapi/customer_disputes_v1.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/customer-disputes.ts
+  customer-partner-referrals@v2:
+    root: ./openapi/customer_partner_referrals_v2.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/customer-partner-referrals.ts
+  invoicing@v2:
+    root: ./openapi/invoicing_v2.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/invoicing.ts
+  notifications-webhooks@v1:
+    root: ./openapi/notifications_webhooks_v1.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/notifications-webhooks.ts
+  payment-experience-web-experience-profiles@v1:
+    root: ./openapi/payment-experience_web_experience_profiles_v1.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/payment-experience-web-experience-profiles.ts
+  payments-payment@v2:
+    root: ./openapi/payments_payment_v2.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/payments-payment.ts
+  payments-payouts-batch@v1:
+    root: ./openapi/payments_payouts_batch_v1.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/payments-payouts-batch.ts
+  reporting-transactions@v1:
+    root: ./openapi/reporting_transactions_v1.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/reporting-transactions.ts
+  shipping-shipment-tracking@v1:
+    root: ./openapi/shipping_shipment_tracking_v1.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/shipping-shipment-tracking.ts
+  vault-payment-tokens@v3:
+    root: ./openapi/vault_payment_tokens_v3.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/vault-payment-tokens.ts
