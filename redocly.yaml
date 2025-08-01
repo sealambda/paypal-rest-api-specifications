@@ -35,10 +35,14 @@ apis:
     root: ./openapi/customer_disputes_v1.json
     x-openapi-ts:
       output: ./generated/typescript-fetch/customer-disputes.ts
+  customer-partner-referrals@v1:
+    root: ./openapi/customer_partner_referrals_v1.json
+    x-openapi-ts:
+      output: ./generated/typescript-fetch/customer-partner-referrals-v1.ts
   customer-partner-referrals@v2:
     root: ./openapi/customer_partner_referrals_v2.json
     x-openapi-ts:
-      output: ./generated/typescript-fetch/customer-partner-referrals.ts
+      output: ./generated/typescript-fetch/customer-partner-referrals-v2.ts
   invoicing@v2:
     root: ./openapi/invoicing_v2.json
     x-openapi-ts:
